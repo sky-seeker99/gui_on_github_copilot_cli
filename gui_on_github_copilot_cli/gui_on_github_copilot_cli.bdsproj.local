@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+  <Transactions>
+    <Transaction>2026/11/29 18:01:22.035.cpp,C:\Users\sky_s\Documents\Borland Studio Projects\Unit1.cpp=E:\gitwork\gui_on_github_copilot_cli\gui_on_github_copilot_cli\_unit1.cpp</Transaction>
+    <Transaction>2026/11/29 18:01:22.035.h,C:\Users\sky_s\Documents\Borland Studio Projects\Unit1.h=E:\gitwork\gui_on_github_copilot_cli\gui_on_github_copilot_cli\_unit1.h</Transaction>
+    <Transaction>2026/11/29 18:01:22.035.dfm,C:\Users\sky_s\Documents\Borland Studio Projects\Unit1.dfm=E:\gitwork\gui_on_github_copilot_cli\gui_on_github_copilot_cli\_unit1.dfm</Transaction>
+    <Transaction>2026/11/29 18:01:28.747.bdsproj,C:\Users\sky_s\Documents\Borland Studio Projects\Project1.bdsproj=E:\gitwork\gui_on_github_copilot_cli\gui_on_github_copilot_cli\gui_on_github_copilot_cli.bdsproj</Transaction>
+  </Transactions>
+</BorlandProject>

@@ -1,7 +1,7 @@
 //---------------------------------------------------------------------------
 
-#ifndef gui_on_github_copilot_cliH
-#define gui_on_github_copilot_cliH
+#ifndef _unit1H
+#define _unit1H
 //---------------------------------------------------------------------------
 #include <Classes.hpp>
 #include <Controls.hpp>
